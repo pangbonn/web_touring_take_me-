@@ -1,0 +1,64 @@
+/* CSS Variables สำหรับสี */
+:root {
+  /* สีหลัก */
+  --color-primary-dark: #1E3A8A;
+  --color-primary-light: #E0F2FE;
+  --color-primary-main: #3B82F6;
+  --color-primary-accent: #60A5FA;
+  --color-primary-highlight: #93C5FD;
+
+  /* สีรอง */
+  --color-secondary-text: #1E3A8A;
+  --color-secondary-textLight: #60A5FA;
+  --color-secondary-background: #E0F2FE;
+  --color-secondary-border: #3B82F6;
+  --color-secondary-disabled: #BDC3B9;
+
+  /* สีสำหรับสถานะ */
+  --color-status-success: #10B981;
+  --color-status-warning: #F59E0B;
+  --color-status-error: #EF4444;
+  --color-status-info: #3B82F6;
+
+  /* สีสำหรับ Social Media */
+  --color-social-line: #00C300;
+  --color-social-facebook: #1877F2;
+  --color-social-tiktok: #000000;
+  --color-social-instagram: #E4405F;
+
+  /* สีสำหรับการโต้ตอบ */
+  --color-interactive-hover: rgba(59, 130, 246, 0.1);
+  --color-interactive-active: rgba(59, 130, 246, 0.2);
+  --color-interactive-focus: rgba(59, 130, 246, 0.3);
+}
+
+/* Utility Classes สำหรับสี */
+.text-primary-dark { color: var(--color-primary-dark) !important; }
+.text-primary-light { color: var(--color-primary-light) !important; }
+.text-primary-main { color: var(--color-primary-main) !important; }
+.text-primary-accent { color: var(--color-primary-accent) !important; }
+.text-primary-highlight { color: var(--color-primary-highlight) !important; }
+
+.bg-primary-dark { background-color: var(--color-primary-dark) !important; }
+.bg-primary-light { background-color: var(--color-primary-light) !important; }
+.bg-primary-main { background-color: var(--color-primary-main) !important; }
+.bg-primary-accent { background-color: var(--color-primary-accent) !important; }
+.bg-primary-highlight { background-color: var(--color-primary-highlight) !important; }
+
+.border-primary-dark { border-color: var(--color-primary-dark) !important; }
+.border-primary-light { border-color: var(--color-primary-light) !important; }
+.border-primary-main { border-color: var(--color-primary-main) !important; }
+.border-primary-accent { border-color: var(--color-primary-accent) !important; }
+.border-primary-highlight { border-color: var(--color-primary-highlight) !important; }
+
+.hover-primary-dark:hover { color: var(--color-primary-dark) !important; }
+.hover-primary-light:hover { color: var(--color-primary-light) !important; }
+.hover-primary-main:hover { color: var(--color-primary-main) !important; }
+.hover-primary-accent:hover { color: var(--color-primary-accent) !important; }
+.hover-primary-highlight:hover { color: var(--color-primary-highlight) !important; }
+
+.hover-bg-primary-dark:hover { background-color: var(--color-primary-dark) !important; }
+.hover-bg-primary-light:hover { background-color: var(--color-primary-light) !important; }
+.hover-bg-primary-main:hover { background-color: var(--color-primary-main) !important; }
+.hover-bg-primary-accent:hover { background-color: var(--color-primary-accent) !important; }
+.hover-bg-primary-highlight:hover { background-color: var(--color-primary-highlight) !important; }
